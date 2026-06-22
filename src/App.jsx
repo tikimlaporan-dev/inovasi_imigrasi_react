@@ -7,7 +7,7 @@ const cards = [
         title: 'Alur Urus Paspor',
         description:
             'Panduan lengkap proses pembuatan paspor mulai dari pendaftaran online, pembayaran, hingga pengambilan paspor.',
-        action: 'COBA LIATT',
+        action: 'Lihat panduan',
         backgroundImage: '/images/alur.png',
         backgroundPosition: 'center 30%',
     },
