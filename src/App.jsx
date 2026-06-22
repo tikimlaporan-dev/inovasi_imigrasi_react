@@ -47,6 +47,18 @@ const cards = [
         backgroundImage: '/images/web.jpg',
         backgroundPosition: 'center 25%',
     },
+    {
+        href: 'https://makassar.imigrasi.go.id/',
+        className: 'card gold-card website-card',
+        badgeClassName: 'card-badge badge-gold',
+        badge: 'Portal',
+        title: 'Website Imigrasi',
+        description:
+            'Kunjungi website resmi Kantor Imigrasi Kelas I Khusus TPI Makassar untuk informasi layanan, berita, dan pengumuman terbaru.',
+        action: 'Kunjungi website',
+        backgroundImage: '/images/web.jpg',
+        backgroundPosition: 'center 25%',
+    },
 ];
 
 function ServiceCard({
